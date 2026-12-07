@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Punto Político: actualidad política española, análisis y noticias de última hora.">
+  <title>Punto Político | Actualidad · España</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="topline"><span id="today"></span><span class="live"><i></i> ACTUALIZACIÓN AUTOMÁTICA</span><div class="toplinks"><a href="#hemeroteca">Hemeroteca</a><a href="#newsletter">Newsletter</a><a href="#footer">Contacto</a></div></div>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="ornament">EL DIARIO DE LA ACTUALIDAD</div>
+      <a class="brand" href="/">PUNTO POLÍTICO</a>
+      <div class="brand-sub">ACTUALIDAD <b>·</b> ESPAÑA</div>
+      <p>La política, sin perder el contexto</p>
+    </div>
+  </header>
+  <nav class="nav"><a class="home" href="/">⌂</a><a href="#espana">España</a><a href="#gobierno">Gobierno</a><a href="#congreso">Congreso</a><a href="#oposicion">Oposición</a><a href="#comunidades">Comunidades</a><a href="#internacional">Internacional</a><a href="#economia">Economía</a><a href="#sociedad">Sociedad</a></nav>
+  <main class="wrap">
+    <div class="breaking"><span>⚡ ÚLTIMA HORA</span><p id="breakingText">La actualidad política, económica y social de España.</p></div>
+    <div class="layout">
+      <section class="maincol">
+        <div class="lead-grid">
+          <article class="lead" id="lead"><div class="lead-shade"></div><div class="lead-copy"><span class="tag">PORTADA</span><h1>La actualidad de España, explicada con contexto</h1><p>Información, claves y análisis para entender qué está pasando.</p><span class="meta">PUNTO POLÍTICO · REDACCIÓN</span></div></article>
+          <div class="secondary" id="secondary"><article class="mini"><div class="mini-photo photo-one"></div><div><span class="tag">ACTUALIDAD</span><h2>Las noticias que marcan la jornada</h2><p>Seguimos los principales asuntos de la agenda pública.</p></div></article><article class="mini"><div class="mini-photo photo-two"></div><div><span class="tag">ANÁLISIS</span><h2>Las claves políticas del día</h2><p>Contexto y seguimiento de las decisiones institucionales.</p></div></article></div>
+        </div>
+        <section class="section" id="espana"><div class="section-head"><h2>Últimas noticias</h2><span>INFORMACIÓN EN ACTUALIZACIÓN</span></div><div class="news-list" id="newsList"><div class="empty">Cargando las últimas noticias…</div></div></section>
+        <section class="section" id="internacional"><div class="section-head"><h2>Más actualidad</h2><span>ESPAÑA · MUNDO · ECONOMÍA</span></div><div class="cards" id="moreNews"></div></section>
+      </section>
+      <aside class="sidebar">
+        <section class="sidebox calendar" id="hemeroteca"><div class="side-title">CALENDARIO DE NOTICIAS</div><div class="month"><button id="prevMonth" aria-label="Mes anterior">‹</button><strong id="monthLabel"></strong><button id="nextMonth" aria-label="Mes siguiente">›</button></div><div class="weekdays"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span></div><div class="days" id="days"></div><p class="calendar-note">Selecciona un día para consultar las noticias archivadas.</p></section>
+        <section class="sidebox"><div class="side-title">LO MÁS LEÍDO</div><ol class="popular" id="popular"><li>Las noticias más destacadas aparecerán aquí.</li></ol></section>
+        <section class="newsletter" id="newsletter"><span class="eyebrow">EL RESUMEN DEL DÍA</span><h2>La política, en tu correo.</h2><p>Recibe una selección de las noticias más importantes.</p><form id="newsletterForm"><input type="email" placeholder="Tu correo electrónico" required><button>Apuntarme</button></form><small>Demo visual: conecta un proveedor de correo para activar suscripciones.</small></section>
+      </aside>
+    </div>
+    <footer id="footer"><a class="footer-brand" href="/">PUNTO POLÍTICO</a><p>Información y análisis de actualidad. Las noticias pertenecen a sus medios de origen.</p><span>© <span id="year"></span> Punto Político</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>
